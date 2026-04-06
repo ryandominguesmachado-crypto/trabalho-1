@@ -1,0 +1,30 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div class="card" id="perfil"></div>
+        <div>
+            <div class="card">
+                <div class="button-container">
+                <button class="back-button" onclick="window.location.href='index.html'">Voltar</button>
+                    </div>
+        </div>
+    <script>
+        fetch('http://localhost:3000/perfil')
+            .then(response => response.json())
+            .then(data => {
+                const perfilDiv = document.getElementById('perfil');
+                perfilDiv.innerHTML = `
+                    <h2>${data.nome}</h2>
+                    <p><strong>Idade:</strong> ${data.idade}</p>    
+                    <p><strong>Nome:</strong> ${data.nome}</p>
+
+                `;
+            })
+            .catch(error => console.error('Erro ao carregar o perfil:', error));
+    </script>
+</body>
+</html>

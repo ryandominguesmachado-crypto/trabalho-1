@@ -1,0 +1,17 @@
+{
+    "perfil": {
+        "nome": "Ryan",
+        "idade": 16
+    },
+    "endereco":{
+        "rua":"rua manoel marques da rocha",
+        "bairro":"bateias",
+        "cep":"8360193"
+    },
+    "escolaridade":{
+        "escola":"CEOPA",
+        "curso":"Desenvolvimento de sistemas",
+        "conclusao":2027
+
+    }
+}
